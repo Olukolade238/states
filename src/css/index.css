@@ -1,0 +1,48 @@
+@charset 'utf-8';
+@import './reset.css';
+
+body {
+    background-color: rgb(188, 155, 175);
+    height: 100svh;
+}
+
+section {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 50px;
+    margin-top: 90px;
+}
+
+input {
+    text-align: center;;
+    color: #fff;
+    font-weight: 600;
+    box-shadow: 1px 2px 2px rgb(233 233 233 / 0.25);
+}
+
+input[type=button] {
+    background-color: #319c78;
+    border: 1px solid #2c906f;
+    &:disabled {
+        background-color: rgb(3, 204, 40);
+        cursor: not-allowed;
+    }
+}
+
+input[type=text] {
+    margin: 0 12px;
+    background-color: transparent;
+    border: 1px solid #fff;
+}
+
+.input-field {
+    width: 200px;
+}
+
+.counter .reset {
+    background-color: #bf2e20;
+    &:disabled {
+        background-color: #ea5f52;
+        cursor: not-allowed;
+    }
+}
